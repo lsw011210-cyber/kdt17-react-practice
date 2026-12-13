@@ -54,7 +54,7 @@ body {
   box-shadow: 0 0 24px #ffce3680;
 }
 
-.green active {
+.green.active {
   background-color: #36dc75;
   box-shadow: 0 0 24px #36dc7580;
 }
@@ -76,7 +76,6 @@ body {
   border-radius: 10px;
   background-color: #334155;
   color: #fff;
-  font-size: 16px;
   cursor: pointer;
 }
 
